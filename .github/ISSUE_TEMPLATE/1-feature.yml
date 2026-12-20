@@ -1,0 +1,48 @@
+name: Feature or change
+description: A prop, an event, a slot, a part or a behaviour of a component, or something in a package
+type: feature
+labels: [component]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep it short: a request fits on one screen, and one issue holds one request. Search the [open and closed requests](https://github.com/empty-tortilla/requests/issues?q=is%3Aissue) first.
+
+        Title it `<component>: <what, in a few words>`, as in `button: a loading state`. The library ships behaviour and never a look: how something looks is a request for the themes.
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: Its tag without `empty-tortilla-`. For something that is not in one component, the package.
+      placeholder: select
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Need
+      description: One or two sentences. What you are building and what stops you. A real case.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The smallest change that would do, by name (the prop, event, slot or part). A sketch of ten lines at most.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: Today
+      description: What you do instead for now, or "nothing works". One sentence.
+  - type: dropdown
+    id: written-by
+    attributes:
+      label: Written by
+      description: Requests written by a person are preferred.
+      options:
+        - I wrote this myself
+        - Drafted by an agent or an AI tool; I read it and it says what I mean
+    validations:
+      required: true

@@ -1,0 +1,49 @@
+name: Theme
+description: A new theme, or a change to the themes (a custom property, a variant, how a component looks)
+title: 'themes: '
+type: feature
+labels: [themes]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep it short: a request fits on one screen, and one issue holds one request. Search the [open and closed requests](https://github.com/empty-tortilla/requests/issues?q=is%3Aissue) first.
+
+        A component that looks broken under a theme is a bug, not a request: it goes to the [themes' own issues](https://github.com/empty-tortilla/css-themes/issues).
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      description: A theme's id, `all` for every theme, or `new` for one that does not exist.
+      placeholder: tortilla
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Need
+      description: One or two sentences. What you are styling and what the themes cannot do. A real case.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The smallest change that would do, by name (the `--et-*` property, the `data-variant` value, the component). For a new theme, what it looks like and what it takes after, in a sentence or two.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: Today
+      description: What you do instead for now, or "nothing works". One sentence.
+  - type: dropdown
+    id: written-by
+    attributes:
+      label: Written by
+      description: Requests written by a person are preferred.
+      options:
+        - I wrote this myself
+        - Drafted by an agent or an AI tool; I read it and it says what I mean
+    validations:
+      required: true

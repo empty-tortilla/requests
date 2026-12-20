@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Bug in the library
+    url: https://github.com/empty-tortilla/empty-tortilla/issues/new/choose
+    about: Something documented that does not work is a bug, not a request.
+  - name: Bug in the themes
+    url: https://github.com/empty-tortilla/css-themes/issues
+    about: A component that looks wrong under a theme.
+  - name: Security vulnerability
+    url: https://github.com/empty-tortilla/empty-tortilla/security/advisories/new
+    about: Report it privately, never in an issue.
+  - name: Writing a request with an agent
+    url: https://github.com/empty-tortilla/llm-docs/blob/HEAD/request.md
+    about: The rules and the template for LLMs and agents.

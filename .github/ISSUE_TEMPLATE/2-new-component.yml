@@ -1,0 +1,49 @@
+name: New component
+description: A component the library does not have
+title: 'new component: '
+type: feature
+labels: [new component]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep it short: a request fits on one screen, and one issue holds one request. Search the [open and closed requests](https://github.com/empty-tortilla/requests/issues?q=is%3Aissue) first, and [the components there are](https://empty-tortilla.com/components/): what you need may be a mode of one of them.
+
+        The library ships behaviour and never a look: ask for what the component does, not for how it looks.
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      description: The name you would give it.
+      placeholder: color-swatch
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Need
+      description: One or two sentences. What you are building, and why no component there is does it. A real case.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What it does, in a few lines (its behaviour, its keyboard, the parts you would style). A link to the same thing in another library says a lot. A sketch of ten lines at most.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: Today
+      description: What you do instead for now, or "nothing works". One sentence.
+  - type: dropdown
+    id: written-by
+    attributes:
+      label: Written by
+      description: Requests written by a person are preferred.
+      options:
+        - I wrote this myself
+        - Drafted by an agent or an AI tool; I read it and it says what I mean
+    validations:
+      required: true
